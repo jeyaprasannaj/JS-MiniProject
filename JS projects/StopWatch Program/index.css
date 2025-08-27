@@ -1,0 +1,74 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(167, 165, 165);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.myh1{
+    font-family: Arial, Helvetica, sans-serif;
+   
+    text-align: center;
+    font-size: 3.5rem;
+}
+#clock{
+    font-size: 4rem;
+    color: rgb(57, 56, 56);
+    text-shadow: 2px 2px 2px rgba(0,0,0,0.3);
+}
+.total{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: aliceblue;
+    border: 2px solid;
+    padding: 40px;
+    border-radius: 10px;
+}
+button{
+    padding: 8px;
+    padding-right: 15px;
+    padding-left: 15px;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+#startBtn{
+    background-color: rgb(31, 173, 31);
+}
+#stopBtn{
+    background-color: rgb(238, 54, 54);
+}
+#resetBtn{
+    background-color: rgb(0, 187, 255);
+}
+#startBtn:hover{
+    background-color: rgba(31, 173, 31,0.8);
+}
+#stopBtn:hover{
+    background-color: rgba(238, 54, 54,0.8);
+}
+#resetBtn:hover{
+    background-color: rgba(0, 187, 255,0.8);
+}
+#startBtn:active{
+    padding: 9px;
+    padding-right: 16px;
+    padding-left: 16px;
+    background-color: rgba(31, 173, 31,0.4);
+}
+#stopBtn:active{
+    padding: 9px;
+    padding-right: 16px;
+    padding-left: 16px;
+    background-color: rgba(238, 54, 54,0.4);
+}
+#resetBtn:active{
+    padding: 9px;
+    padding-right: 16px;
+    padding-left: 16px;
+    background-color: rgba(0, 187, 255,0.4);
+}

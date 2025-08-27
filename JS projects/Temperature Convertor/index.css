@@ -1,0 +1,35 @@
+div{
+    margin-left: 38%;
+    text-align: center;
+    margin-right: 38%;
+    padding:15px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+}
+h1{
+    color: blue;
+}
+label{
+    font-weight: bold;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+button{
+    background-color: red;
+    border: none;
+    border-radius: 4px;
+    padding: 8px;
+    cursor: pointer;
+    transition: opacity 0.20s;
+}
+button:hover{
+    opacity: 0.7;
+}
+button:active{
+    opacity: 0.4;
+}
+#input{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    padding: 5px;
+    border-width: 2px;
+    font-size: 15px;
+}
